@@ -3,508 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glowify - Skincare Redefined</title>
 
-    <title>Rupam Kumari | Portfolio</title>
-
+    <link rel="stylesheet" href="style.css">
+    
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <style>
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background: #0b0b16;
-            color: white;
-        }
-
-        /* HEADER */
-
-        header {
-            background: #111121;
-            padding: 20px 9%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            border-bottom: 1px solid #292940;
-        }
-
-        .logo {
-            font-size: 27px;
-            font-weight: 800;
-            color: #a78bfa;
-        }
-
-        .logo span {
-            color: white;
-        }
-
-        nav {
-            display: flex;
-            gap: 30px;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #ddd;
-            font-size: 14px;
-            transition: 0.3s;
-        }
-
-        nav a:hover {
-            color: #a78bfa;
-        }
-
-        /* HERO */
-
-        .hero {
-            min-height: 85vh;
-            display: flex;
-            align-items: center;
-            padding: 80px 10%;
-            background:
-            radial-gradient(circle at 80% 40%, #392269 0%, transparent 35%),
-            #0b0b16;
-        }
-
-        .hero-content {
-            max-width: 750px;
-        }
-
-        .hero-content h4 {
-            color: #a78bfa;
-            font-size: 18px;
-            margin-bottom: 15px;
-        }
-
-        .hero-content h1 {
-            font-size: clamp(40px, 6vw, 68px);
-            line-height: 1.2;
-            margin-bottom: 15px;
-        }
-
-        .hero-content h1 span {
-            color: #a78bfa;
-        }
-
-        .hero-content h2 {
-            color: #c4b5fd;
-            font-size: 25px;
-            margin-bottom: 20px;
-        }
-
-        .hero-content p {
-            color: #aaaabc;
-            line-height: 1.9;
-            font-size: 15px;
-            max-width: 600px;
-            margin-bottom: 30px;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 13px 30px;
-            background: #8b5cf6;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: 600;
-            transition: 0.3s;
-        }
-
-        .btn:hover {
-            background: #6d28d9;
-            transform: translateY(-5px);
-            box-shadow: 0 5px 20px #8b5cf655;
-        }
-
-        /* COMMON SECTION */
-
-        section {
-            padding: 85px 10%;
-        }
-
-        .heading {
-            text-align: center;
-            margin-bottom: 50px;
-        }
-
-        .heading h2 {
-            font-size: 38px;
-        }
-
-        .heading h2 span {
-            color: #a78bfa;
-        }
-
-        .heading p {
-            color: #9999aa;
-            margin-top: 10px;
-        }
-
-        /* ABOUT */
-
-        .about {
-            background: #111121;
-        }
-
-        .about-box {
-            max-width: 850px;
-            margin: auto;
-            text-align: center;
-            background: #1a1a2e;
-            padding: 40px;
-            border-radius: 15px;
-            border: 1px solid #33334b;
-            transition: 0.3s;
-        }
-
-        .about-box:hover {
-            border-color: #a78bfa;
-        }
-
-        .about-box p {
-            color: #b8b8c8;
-            line-height: 2;
-            font-size: 15px;
-        }
-
-        /* SKILLS */
-
-        .skills-container {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
-        }
-
-        .skill-card {
-            background: #17172a;
-            padding: 30px 20px;
-            text-align: center;
-            border-radius: 12px;
-            border: 1px solid #2e2e47;
-            transition: 0.3s;
-        }
-
-        .skill-card:hover {
-            transform: translateY(-10px);
-            border-color: #a78bfa;
-            box-shadow: 0 10px 25px #8b5cf622;
-        }
-
-        .skill-card .icon {
-            font-size: 38px;
-            margin-bottom: 15px;
-        }
-
-        .skill-card h3 {
-            color: #c4b5fd;
-            margin-bottom: 10px;
-        }
-
-        .skill-card p {
-            color: #aaaabc;
-            font-size: 13px;
-        }
-
-        /* CONTACT */
-
-        .contact {
-            background: #111121;
-        }
-
-        .contact-box {
-            max-width: 650px;
-            margin: auto;
-            text-align: center;
-            padding: 40px;
-            background: #1a1a2e;
-            border-radius: 15px;
-            border: 1px solid #33334b;
-        }
-
-        .contact-box h3 {
-            font-size: 26px;
-            margin-bottom: 15px;
-        }
-
-        .contact-box p {
-            color: #aaaabc;
-            margin-bottom: 20px;
-            line-height: 1.8;
-        }
-
-        .contact-box a {
-            color: #c4b5fd;
-            text-decoration: none;
-        }
-
-        /* FOOTER */
-
-        footer {
-            background: #090914;
-            text-align: center;
-            padding: 25px;
-            color: #9999aa;
-            font-size: 13px;
-        }
-
-        /* RESPONSIVE */
-
-        @media(max-width: 768px) {
-
-            header {
-                flex-direction: column;
-                gap: 18px;
-            }
-
-            nav {
-                gap: 15px;
-                flex-wrap: wrap;
-                justify-content: center;
-            }
-
-            .hero {
-                text-align: center;
-                justify-content: center;
-                padding: 70px 6%;
-            }
-
-            .hero-content p {
-                margin-left: auto;
-                margin-right: auto;
-            }
-
-            .skills-container {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            section {
-                padding: 65px 6%;
-            }
-        }
-
-        @media(max-width: 480px) {
-
-            .skills-container {
-                grid-template-columns: 1fr;
-            }
-
-            .heading h2 {
-                font-size: 30px;
-            }
-
-            .about-box,
-            .contact-box {
-                padding: 25px;
-            }
-
-        }
-
-    </style>
 </head>
 
 <body>
 
-    <!-- HEADER -->
-
+    <!-- Navbar -->
     <header>
+        <nav class="navbar">
+            <h2 class="logo">Glow<span>ify</span></h2>
 
-        <div class="logo">RUPAM KUMARI<span></span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
+            <a href="#features" class="nav-btn">Explore Now</a>
         </nav>
-
     </header>
 
 
-    <!-- HERO SECTION -->
-
-    <div class="hero" id="home">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
 
         <div class="hero-content">
+            <p class="tagline">✨ YOUR BEAUTY, OUR PRIORITY</p>
 
-            <h4>WELCOME TO MY PORTFOLIO</h4>
+            <h1>
+                Let Your Skin
+                <span>Shine Naturally.</span>
+            </h1>
 
-            <h1>Hello, I'm <span>Rupam Kumari</span></h1>
-
-            <h2>Frontend Developer</h2>
-
-            <p>
-                I am passionate about creating modern,
-                attractive and user-friendly websites.
-                I love learning new technologies and
-                transforming creative ideas into digital
-                experiences.
+            <p class="description">
+                Discover the beauty of healthy, glowing skin.
+                Experience premium skincare products made
+                with love and natural ingredients.
             </p>
 
-            <a href="#about" class="btn">Discover More →</a>
+            <div class="hero-buttons">
+                <a href="#features" class="primary-btn">Discover More →</a>
+                <a href="#about" class="secondary-btn">Learn More</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800"
+                alt="Premium skincare products">
+        </div>
+
+    </section>
+
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+
+        <div class="section-heading">
+            <p>WHY CHOOSE US?</p>
+            <h2>Beauty Meets <span>Nature</span></h2>
+            <p>Everything your skin needs to glow.</p>
+        </div>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <div class="icon">🌿</div>
+                <h3>Natural Ingredients</h3>
+                <p>Made with carefully selected ingredients for your skin.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">💧</div>
+                <h3>Deep Hydration</h3>
+                <p>Keep your skin hydrated, soft and naturally glowing.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">✨</div>
+                <h3>Healthy Glow</h3>
+                <p>Bring out your natural beauty with our skincare range.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">🐰</div>
+                <h3>Cruelty Free</h3>
+                <p>Beauty products created with care and compassion.</p>
+            </div>
 
         </div>
 
-    </div>
+    </section>
 
 
-    <!-- ABOUT SECTION -->
-
+    <!-- About Section -->
     <section class="about" id="about">
+        <h2>Your Skin Deserves The Best!</h2>
+        <p>
+            Glowify believes that every skin deserves care,
+            confidence and natural beauty.
+        </p>
 
-        <div class="heading">
-
-            <h2>About <span>Me</span></h2>
-
-            <p>Know more about me</p>
-
-        </div>
-
-        <div class="about-box">
-
-            <p>
-                Hello! I am Rupam Kumari, an aspiring
-                Frontend Developer with a passion for
-                web development.
-
-                I have knowledge of HTML, CSS, JavaScript
-                and React.js. I enjoy creating responsive
-                websites and solving programming problems.
-
-                I have also worked on an ATS-based Resume
-                Matching System that analyzes resumes
-                and job descriptions to calculate matching
-                scores.
-
-                My goal is to continuously improve my
-                technical skills and build creative
-                digital solutions.
-            </p>
-
-        </div>
-
+        <a href="#home" class="primary-btn">Explore Glowify →</a>
     </section>
 
 
-    <!-- SKILLS SECTION -->
-
-    <section id="skills">
-
-        <div class="heading">
-
-            <h2>My <span>Skills</span></h2>
-
-            <p>Technologies and tools I work with</p>
-
-        </div>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                <div class="icon">🌐</div>
-                <h3>HTML5</h3>
-                <p>Creating structured web pages.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="icon">🎨</div>
-                <h3>CSS3</h3>
-                <p>Designing beautiful interfaces.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="icon">⚡</div>
-                <h3>JavaScript</h3>
-                <p>Building interactive websites.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="icon">⚛️</div>
-                <h3>React.js</h3>
-                <p>Developing reusable components.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="icon">🐍</div>
-                <h3>Python</h3>
-                <p>Programming and problem solving.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="icon">💻</div>
-                <h3>Git & GitHub</h3>
-                <p>Version control and collaboration.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-
-    <section class="contact" id="contact">
-
-        <div class="heading">
-
-            <h2>Contact <span>Me</span></h2>
-
-            <p>Let's connect and work together</p>
-
-        </div>
-
-        <div class="contact-box">
-
-            <h3>Let's Talk!</h3>
-
-            <p>
-                Have a question or an exciting opportunity?
-                Feel free to contact me.
-            </p>
-
-            <p>
-                Email:
-                <a href="mailto:your-email@example.com">
-                    rupamjha405@gmail.com
-                </a>
-            </p>
-
-            <p>
-                LinkedIn:
-                <a href="#"><linkedin class="com"></linkedin>/in/rupamjha17</a>
-            </p>
-
-            <p>
-                GitHub:
-                <a href="#"><github class="com"></github>rupamjha17</a>
-            </p>
-
-            <a href="mailto:your-rupamjha405@gmail.com" class="btn">
-                Send Message →
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
-
+    <!-- Footer -->
     <footer>
+        <h2 class="logo">Glow<span>ify.</span></h2>
 
-        <p>© 2026 Rupam Kumari. All Rights Reserved.</p>
+        <p>Beauty begins with healthy skin.</p>
 
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Glowify. All Rights Reserved.
+        </p>
     </footer>
 
 </body>
 </html>
-
